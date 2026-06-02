@@ -1,0 +1,23 @@
+# Nmap 7.99 scan initiated Tue Jun  2 08:23:54 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -p- -O -oN nmap-initial-scan.txt 10.129.9.114
+Nmap scan report for 10.129.9.114
+Host is up (0.084s latency).
+Not shown: 65534 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+3306/tcp open  mysql?
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.5.5-10.3.27-MariaDB-0+deb10u1
+|   Thread ID: 67
+|   Capabilities flags: 63486
+|   Some Capabilities: LongColumnFlag, Support41Auth, Speaks41ProtocolOld, FoundRows, SupportsTransactions, Speaks41ProtocolNew, IgnoreSigpipes, InteractiveClient, ODBCClient, IgnoreSpaceBeforeParenthesis, SupportsLoadDataLocal, ConnectWithDatabase, DontAllowDatabaseTableColumn, SupportsCompression, SupportsMultipleResults, SupportsMultipleStatments, SupportsAuthPlugins
+|   Status: Autocommit
+|   Salt: kUHHnu}8<egW]LDN?0qj
+|_  Auth Plugin Name: mysql_native_password
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5
+OS details: Linux 5.0 - 5.14
+Network Distance: 2 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jun  2 08:27:35 2026 -- 1 IP address (1 host up) scanned in 220.82 seconds
